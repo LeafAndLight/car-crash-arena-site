@@ -1,0 +1,17 @@
+.nojekyll
+.well-known/security.txt
+FILE_LIST.txt
+README.md
+assets/customize.jpg
+assets/gameplay-chaos.jpg
+assets/gameplay-jump.jpg
+assets/gameplay-main.jpg
+assets/hero.jpg
+assets/icon.jpg
+data-deletion/index.html
+index.html
+privacy.html
+privacy/index.html
+robots.txt
+sitemap.xml
+styles.css

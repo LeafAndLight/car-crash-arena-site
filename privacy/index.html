@@ -1,50 +1,86 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Privacy Policy for Car Crash Arena by Leaf and Light Studio."><meta name="robots" content="index,follow"><title>Privacy Policy — Car Crash Arena</title><link rel="icon" href="../assets/icon.jpg"><link rel="stylesheet" href="../styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Privacy Policy for Car Crash Arena by Leaf and Light Studio.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://leafandlight.github.io/car-crash-arena-site/privacy/">
+  <title>Privacy Policy — Car Crash Arena</title>
+  <link rel="icon" href="../assets/icon.jpg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
 <body class="legal">
-  <header class="legal-header"><div class="container nav"><a class="brand" href="../">Car Crash <span>Arena</span></a><nav class="links" aria-label="Legal navigation"><a href="../data-deletion/">Delete my data</a><a href="../">Back to game</a></nav></div></header>
+  <header class="legal-header">
+    <div class="container nav">
+      <a class="brand" href="../">Car Crash <span>Arena</span></a>
+      <nav class="links" aria-label="Legal navigation"><a href="../data-deletion/">Delete my data</a><a href="../">Back to game</a></nav>
+    </div>
+  </header>
+
   <main class="legal-main">
-    <span class="kicker">Player data, plainly explained</span><h1>Privacy Policy</h1><p class="legal-meta"><strong>Effective and last updated:</strong> August 3, 2026</p>
-    <div class="summary"><strong>Short version:</strong> Car Crash Arena accesses limited Meta Horizon user data to identify the signed-in player and provide global and friends leaderboards. We do not sell this data or use it for advertising. <strong>Every user, in every country, may request deletion at no cost</strong> using our <a href="../data-deletion/">Data Deletion page</a> or by emailing <a href="mailto:leafandlightstudio@gmail.com?subject=Car%20Crash%20Arena%20Data%20Deletion%20Request">leafandlightstudio@gmail.com</a>.</div>
+    <span class="kicker">Player data, plainly explained</span>
+    <h1>Privacy Policy</h1>
+    <p class="legal-meta"><strong>Effective and last updated:</strong> August 6, 2026</p>
+
+    <div class="summary"><strong>Summary:</strong> Car Crash Arena uses a limited set of Meta Horizon account data and local VR input data to authenticate the signed-in player, display the player's Meta Horizon display name, and operate global and Friends leaderboards. The Game does not use Meta profile images, sell personal data, use personal data for advertising, or maintain a developer-operated server database of Meta profile data. <strong>Every user, in every country, may request deletion at no cost</strong> through our <a href="../data-deletion/">Data Deletion page</a> or by emailing <a href="mailto:leafandlightstudio@gmail.com?subject=Car%20Crash%20Arena%20Data%20Deletion%20Request">leafandlightstudio@gmail.com</a>.</div>
 
     <h2>1. Developer and data controller</h2>
     <p>Car Crash Arena (the “Game”) is developed and operated by <strong>Eduardo Oscar Maiczak Jaeger, doing business as Leaf and Light Studio</strong>, located in Brazil. Eduardo Oscar Maiczak Jaeger determines the purposes and means of the processing described in this policy and is the data controller.</p>
-    <p>Privacy and support contact: <a href="mailto:leafandlightstudio@gmail.com">leafandlightstudio@gmail.com</a>.</p>
+    <p>Privacy, support, deletion, and security contact: <a href="mailto:leafandlightstudio@gmail.com">leafandlightstudio@gmail.com</a>.</p>
 
-    <h2>2. Specific data collected and how it is used</h2>
-    <table class="data"><thead><tr><th>Data</th><th>Collection and use</th></tr></thead><tbody>
-      <tr><td><strong>Meta Horizon User ID</strong></td><td>A game-scoped unique identifier obtained through the Meta Horizon Platform SDK. We use it to identify the signed-in player, associate a submitted score with that player and retrieve the correct leaderboard entries.</td></tr>
-      <tr><td><strong>Meta Horizon user profile</strong></td><td>The player's Meta Horizon display name and profile image are obtained through the Platform SDK and shown in leaderboard interfaces so players can identify themselves and other ranked players.</td></tr>
-      <tr><td><strong>Leaderboard data</strong></td><td>Scores, ranks and related leaderboard entries are submitted to and retrieved from Meta Horizon platform services to provide global and friends rankings.</td></tr>
-      <tr><td><strong>Entitlement and platform responses</strong></td><td>Meta may return entitlement status and technical success or error responses required to authenticate the app and operate its platform features.</td></tr>
-      <tr><td><strong>Support communications</strong></td><td>If you email us, we receive your email address, message and any information you choose to include so we can respond to your request.</td></tr>
-    </tbody></table>
-    <p>The Game does not request microphone recordings, camera images, precise location, contacts or advertising identifiers for these leaderboard features.</p>
+    <h2>2. Specific data processed and how it is used</h2>
+    <table class="data">
+      <thead><tr><th>Data</th><th>Collection and use</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Meta Horizon User ID</strong></td><td>An app-scoped identifier obtained through the Meta Horizon Platform SDK after entitlement and sign-in checks. The Game uses it to identify the signed-in player, associate local progress with that player, submit scores, and retrieve the correct leaderboard context. It is stored locally in the Game's app data on the headset and is not maintained in a separate Leaf and Light Studio server database.</td></tr>
+        <tr><td><strong>Meta Horizon display name</strong></td><td>The player's Meta Horizon username or display name is obtained through the Platform SDK, displayed in leaderboard rows, and stored locally in the Game's app data so the current player can be identified. <strong>The Game does not request or display Meta profile images.</strong></td></tr>
+        <tr><td><strong>Friends relationship filtering</strong></td><td>When the player selects the Friends leaderboard, Meta Horizon filters leaderboard entries according to eligible Meta Horizon relationships. The Game does not request, download, or store a standalone friends, followers, or contacts list.</td></tr>
+        <tr><td><strong>Leaderboard scores and gameplay statistics</strong></td><td>The Game submits and retrieves scores, ranks, and related statistics through Meta Horizon leaderboards. The current leaderboards cover maximum coins, maximum green fluid, and maximum XP. These values may be associated with the player's Meta Horizon identity within Meta's leaderboard service.</td></tr>
+        <tr><td><strong>Entitlement and technical platform responses</strong></td><td>Meta may return entitlement status and technical success or error responses required to initialize the app and operate Platform SDK features.</td></tr>
+        <tr><td><strong>Local installation identifier</strong></td><td>When no Meta identity is available, the Game may generate a random identifier stored only in local app data to organize local progress. It is not derived from a hardware serial number or advertising identifier and is not transmitted to Leaf and Light Studio or used for cross-app tracking.</td></tr>
+        <tr><td><strong>VR tracking and input data</strong></td><td>The Game processes headset pose, controller pose, and controller button or axis input locally and in real time to provide the VR experience. Some builds may expose abstracted hand-tracking input through the Meta Quest/OpenXR runtime when that feature is enabled. Leaf and Light Studio does not record, upload, sell, or maintain a separate database of this tracking data.</td></tr>
+        <tr><td><strong>Locally saved photo-mode images</strong></td><td>If the player deliberately saves an in-game photo, the image is stored locally in the Game's app storage on that headset. Leaf and Light Studio does not automatically upload those images.</td></tr>
+        <tr><td><strong>Support, deletion, or security communications</strong></td><td>If you contact us, we receive your email address, message, and any information you choose to include so we can respond, verify a request, resolve a problem, or address a security report.</td></tr>
+      </tbody>
+    </table>
+    <p>At the effective date, the Game does not request Meta profile images, Meta user access tokens, microphone recordings, passthrough camera feeds, precise location, address-book contacts, eye tracking, face tracking, full-body tracking, or advertising identifiers.</p>
 
     <h2>3. Purposes and legal bases</h2>
-    <p>We process the data above only to authenticate the current Meta Horizon player; submit and display scores; provide global and friends leaderboards; prevent misuse; troubleshoot platform features; respond to support and deletion requests; and comply with law. Where applicable, the legal bases are providing the service requested by the player, our legitimate interests in operating and securing the Game, and compliance with legal obligations.</p>
-    <p>We do <strong>not</strong> use Meta Horizon User Data for targeted advertising, cross-app tracking, unrelated profiling or sale.</p>
+    <p>We process the data described above only to authenticate the current Meta Horizon player; preserve and load local progress; submit and display scores; provide global and Friends leaderboards; operate real-time VR controls; save user-requested photo-mode images locally; prevent misuse; troubleshoot platform features; respond to support, deletion, and security requests; and comply with law.</p>
+    <p>Where applicable, the legal bases are providing the game experience requested by the player, our legitimate interests in operating and securing the Game, and compliance with legal obligations. We do <strong>not</strong> use Meta Horizon User Data or Device User Data for targeted advertising, cross-app tracking, unrelated profiling, or sale.</p>
 
     <h2>4. Leaderboard visibility and sharing</h2>
-    <p>Leaderboard scores, ranks, display names and profile images may be visible to other eligible Meta Horizon users through the Game's global leaderboard. The friends leaderboard limits results according to the connections and access returned by Meta Horizon platform services.</p>
-    <p><strong>Meta Platforms, Inc.</strong> provides the Meta Horizon account, identity, entitlement and leaderboard infrastructure. Data sent to or received from those platform services is also processed by Meta under its own terms and privacy policies. We do not authorize independent third parties to access Meta Horizon User Data for advertising or sale.</p>
+    <p>Scores, ranks, gameplay statistics, and Meta Horizon display names may be visible to other eligible Meta Horizon users through the Game's global leaderboard. The Friends leaderboard limits the returned entries according to relationship filtering performed by Meta Horizon. The Game does not display Meta profile images.</p>
+    <p><strong>Meta Platforms, Inc.</strong> provides the Meta Horizon account, identity, entitlement, relationship-filtering, and leaderboard infrastructure. Data sent to or received from those platform services is also processed by Meta under Meta's own terms and privacy policies. Leaf and Light Studio does not authorize independent third parties to use this data for advertising or sale.</p>
 
     <h2>5. Storage and retention</h2>
-    <p>Leaf and Light Studio does not maintain a separate developer-operated server database containing Meta Horizon User IDs, display names or profile images. The Game processes these values when needed to operate platform features. Scores and leaderboard entries are stored through Meta Horizon platform services; platform-side retention is governed by Meta's applicable terms and settings.</p>
-    <p>Temporary in-memory data is discarded when no longer needed or when the Game session ends. Local settings and save data may remain on the headset until the player clears the Game's app data or uninstalls the Game. Support and deletion-request emails are retained only as long as reasonably necessary to complete the request, keep appropriate records and comply with law.</p>
+    <ul>
+      <li><strong>Local identity and progress:</strong> the app-scoped Meta Horizon User ID, display name, random local installation identifier, settings, and game progress may remain in local app storage on the headset until the player clears the Game's app data or uninstalls the Game.</li>
+      <li><strong>Leaderboard data:</strong> scores, ranks, display names, and related leaderboard statistics are stored through Meta Horizon platform services. Leaf and Light Studio does not maintain a separate server-side copy of that Meta profile data.</li>
+      <li><strong>Temporary data:</strong> leaderboard rows and VR input data held in memory are discarded when replaced, no longer needed, or when the Game session ends.</li>
+      <li><strong>Photo-mode images:</strong> locally saved images remain on the headset until the player deletes them, clears app data, or uninstalls the Game.</li>
+      <li><strong>Communications:</strong> support, deletion, and security emails are retained only as long as reasonably necessary to complete the request, preserve appropriate records, and comply with law.</li>
+    </ul>
+    <p>The current Game build does not send Meta Horizon User Data or Device User Data to a developer-operated analytics, advertising, crash-reporting, or custom backend service.</p>
 
     <h2>6. Free deletion mechanism for every user</h2>
-    <p><strong>The right to request deletion is available free of charge to every Car Crash Arena user, regardless of country or region.</strong> It is not limited to residents of Brazil, the European Union, California or any other location.</p>
+    <p><strong>The right to request deletion is available free of charge to every Car Crash Arena user, regardless of country or region.</strong></p>
     <p>To request deletion:</p>
-    <ol><li>Open our public <a href="../data-deletion/">Data Deletion Instructions</a>; or</li><li>Email <a href="mailto:leafandlightstudio@gmail.com?subject=Car%20Crash%20Arena%20Data%20Deletion%20Request">leafandlightstudio@gmail.com</a> with the subject <strong>Car Crash Arena Data Deletion Request</strong>.</li></ol>
-    <p>State that you want data associated with the Game deleted. Do not send a password or sensitive identity document in your first message. We may request limited information needed to verify and locate the request. We will respond and complete eligible requests within the period required by applicable law.</p>
-    <p>Because Leaf and Light Studio does not maintain a separate server-side copy of Meta Horizon profile data, we may confirm that no such copy exists. Players can remove local Game data through the headset's app-data controls or by uninstalling the Game. Meta account and platform-side data must also be managed through Meta's privacy and account tools; we will provide reasonable assistance regarding our use of Meta Horizon platform features.</p>
+    <ol>
+      <li>Open our public <a href="../data-deletion/">Data Deletion Instructions</a>; or</li>
+      <li>Email <a href="mailto:leafandlightstudio@gmail.com?subject=Car%20Crash%20Arena%20Data%20Deletion%20Request">leafandlightstudio@gmail.com</a> with the subject <strong>Car Crash Arena Data Deletion Request</strong>.</li>
+    </ol>
+    <p>Include the Meta Horizon username or display name shown in the Game and, when possible, a screenshot of the relevant leaderboard row. Do not send a password, access token, app secret, or sensitive identity document. We may request limited additional information needed to verify and locate the request.</p>
+    <p>After reasonable verification, Leaf and Light Studio will delete eligible personal data under its control without undue delay, including applicable support communications and eligible Car Crash Arena leaderboard entries through available Meta developer tools. Local Game data cannot be deleted remotely by us because it remains on the user's headset; the player can remove it through the headset's app-storage controls or by uninstalling the Game.</p>
+    <p>Leaf and Light Studio does not control the user's general Meta account or account-level Meta Horizon profile. Requests concerning account-level records outside Car Crash Arena must be handled through Meta's privacy and account tools.</p>
 
     <h2>7. Other privacy rights</h2>
-    <p>Depending on applicable law, users may also request confirmation of processing, access, correction, restriction, objection, portability or information about sharing. These requests are available through the same contact mechanism above. In Brazil, applicable rights may arise under the LGPD.</p>
+    <p>Depending on applicable law, users may also request confirmation of processing, access, correction, restriction, objection, portability, or information about sharing. These requests are available through the same contact mechanism above. In Brazil, applicable rights may arise under the LGPD.</p>
 
     <h2>8. Security and international processing</h2>
     <p>We use reasonable technical and organizational safeguards appropriate to the limited data involved. No transmission or storage method is completely secure. Meta may process platform data in countries other than the user's own as described in Meta's applicable privacy materials.</p>
+    <p>Security vulnerabilities concerning the Game or this website may be reported to <a href="mailto:leafandlightstudio@gmail.com?subject=Car%20Crash%20Arena%20Security%20Report">leafandlightstudio@gmail.com</a> with the subject <strong>Car Crash Arena Security Report</strong>.</p>
 
     <h2>9. Children's privacy</h2>
     <p>The Game is intended for players aged 13 and older and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided personal data to us, use the deletion mechanism above so we can take appropriate action.</p>
@@ -56,5 +92,7 @@
     <p>We will update this policy before materially changing how the Game processes personal data. The revised version will remain available at this same public URL with an updated effective date.</p>
     <p><strong>Eduardo Oscar Maiczak Jaeger</strong><br>Doing business as Leaf and Light Studio<br>Brazil<br><a href="mailto:leafandlightstudio@gmail.com">leafandlightstudio@gmail.com</a></p>
   </main>
+
   <footer class="footer"><div class="container fine">© 2026 Leaf and Light Studio · <a href="../">Car Crash Arena</a> · <a href="../data-deletion/">Data Deletion</a></div></footer>
-</body></html>
+</body>
+</html>
